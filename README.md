@@ -25,7 +25,8 @@ A console-based library resource simulation written in C++. The application mode
 This project requires a C++20-compatible compiler because it uses `std::counting_semaphore`.
 
 ```bash
-g++ -std=c++20 -Wall -Wextra -pedantic -pthread library.cpp -o library ./library
+g++ -std=c++20 -Wall -Wextra -pedantic -pthread library.cpp -o library.exe
+.\library.exe
 ```
 
 Choose an option from the menu. Before starting the automated simulation, return any books borrowed through the manual menu.
